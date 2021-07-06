@@ -164,95 +164,93 @@ portIf = actorId % 10
 
 As far as I'm aware, these all of the possible actor types for Nodon that can actually be used:
 
-| ActorType | Notes |
+| ActorType | Name |
 |:----------|:------|
-| `Invalid` | |
-| `FoundIrMarkerNode` | |
-| `ButtonPressedNode` | |
-| `IsTouchNode` | |
-| `VibrateNode` | |
-| `GaugeNode` | |
-| `EmitIrLedNode` | |
-| `AndNode` | |
-| `NotNode` | |
-| `FlagNode` | |
-| `TimerNode` | |
-| `CounterNode` | |
-| `SpoitNode` | |
-| `CommentNode` | |
-| `PlayBgmNode` | |
-| `Move2dNode` | |
-| `CalculationNode` | |
-| `QuantizationNode` | |
-| `AlwaysOnNode` | |
-| `AngleDistanceNode` | |
-| `IntegerRandomNode` | |
-| `OnStartNode` | |
-| `PlzObjBreakCountNode` | |
-| `PlzRigidNode` | |
-| `PlzCommentRigidNode` | |
-| `PlzScoreRigidNode` | |
-| `PlzMoveRigidNode` | |
-| `PlzRotateRigidNode` | |
-| `PlzStretchRigidNode` | |
-| `PlzPullForceNode` | |
-| `PlzGeneratorNode` | |
-| `PlzRopeNode` | |
-| `PlzSensorNode` | |
-| `PlzTouchSensorNode` | |
-| `PlzObjWarpEnterNode` | |
-| `PlzObjWarpExitNode` | |
-| `PlzFancyRigidNode` | |
-| `PlzHumanNode` | |
-| `PlzCarNode` | |
-| `PlzUfoNode` | |
-| `PlzHandNode` | |
-| `PlzHeadNode` | |
-| `PlzCameraDirectionNode` | |
-| `PlzCameraLookAtNode` | |
-| `PlzCameraViewAngleNode` | |
-| `PlzPlaySpeedNode` | |
-| `PlzGravityNode` | |
-| `PlzFieldConfigNode` | |
-| `PlzResetNode` | |
-| `PlzExitNode` | |
-| `PlzChangeFileNode` | |
-| `WireWarpInNode` | |
-| `ConstantNode` | |
-| `MappingNode` | |
-| `PlzPositionSensorNode` | |
-| `PlzAccelerationSensorNode` | |
-| `PlzAngleSensorNode` | |
-| `PlzRotationSensorNode` | |
-| `PlzBreakSensorNode` | |
-| `PlzBrokenSensorNode` | |
-| `PlzGrabSensorNode` | |
-| `PlzJointSliderNode` | |
-| `PlzCameraPositionNode` | |
-| `PlzBindCommanderNode` | |
-| `ComparisonNode` | |
-| `TriggerNode` | |
-| `AtanNode` | |
-| `TrigonometricNode` | |
-| `SquareRootNode` | |
-| `PlzJointSingleAxisSliderNode` | |
-| `PlzGeneratorFewNode` | |
-| `PlzGeneratorManyNode` | |
-| `PlzSoundEffectNode` | |
-| `PlzTextureNode` | |
-| `AbsoluteValueNode` | |
-| `NegationNode` | |
-| `TouchPositionNode` | |
-| `PlzEasyCamera` | |
-| `TpbPuzzleClearNode` | |
-| `TpbPuzzlePalletNode` | |
-| `IntegratedSurfaceUpwardNode` | |
-| `IntegratedAxisAngleNode` | |
-| `PlzTpsCamera` | |
-| `TpbCounterNode` | |
-| `TpbPlaySoundNode` | |
-| `TpbPlayBgmNode` | |
-| `PlzIntegratedEffectNode` | |
-| `IntegratedSwingedNode` | |
+| `Invalid` | Placeholder slot for a Nodon |
+| `FoundIrMarkerNode` | IR Motion Camera |
+| `ButtonPressedNode` | Button |
+| `IsTouchNode` | If Touched |
+| `VibrateNode` | Vibrate |
+| `GaugeNode` | Marker Display |
+| `EmitIrLedNode` | IR Light |
+| `AndNode` | AND |
+| `NotNode` | NOT |
+| `FlagNode` | Flag |
+| `TimerNode` | Timer |
+| `SpoitNode` | Target |
+| `CommentNode` | Comment |
+| `PlayBgmNode` | Background Music |
+| `Move2dNode` | 2D Marker Display |
+| `CalculationNode` | Calculator |
+| `QuantizationNode` | Digitize |
+| `AlwaysOnNode` | Continuous Marker Display |
+| `AngleDistanceNode` | Angle Difference |
+| `IntegerRandomNode` | Random |
+| `OnStartNode` | On Start |
+| `PlzObjBreakCountNode` | Object Break |
+| `PlzRigidNode` | Object |
+| `PlzCommentRigidNode` | Text |
+| `PlzScoreRigidNode` | Number Object |
+| `PlzMoveRigidNode` | Moving Object |
+| `PlzRotateRigidNode` | Rotating Object |
+| `PlzStretchRigidNode` | Extending Object |
+| `PlzPullForceNode` | Attract Object |
+| `PlzGeneratorNode` | Launch Object (10) |
+| `PlzRopeNode` | Rope |
+| `PlzTouchSensorNode` | Rope Connector |
+| `PlzObjWarpEnterNode` | Teleport Object Entrance |
+| `PlzObjWarpExitNode` | Teleport Object Exit |
+| `PlzFancyRigidNode` | Fancy Object |
+| `PlzHumanNode` | Person |
+| `PlzCarNode` | Car |
+| `PlzUfoNode` | UFO |
+| `PlzHandNode` | Hand |
+| `PlzHeadNode` | Head |
+| `PlzCameraDirectionNode` | Camera Direction |
+| `PlzCameraLookAtNode` | Camera Target |
+| `PlzCameraViewAngleNode` | Camera Field of View |
+| `PlzPlaySpeedNode` | Slow Time |
+| `PlzGravityNode` | Reduce Gravity |
+| `PlzFieldConfigNode` | World |
+| `PlzResetNode` | Reset |
+| `PlzExitNode` | End Game |
+| `PlzChangeFileNode` | Swap Game |
+| `WireWarpInNode` | Wormhole Entrance |
+| `WireWarpOutNode` | Wormhole Exit |
+| `ConstantNode` | Constant |
+| `MappingNode` | Mapping |
+| `PlzPositionSensorNode` | Location Sensor |
+| `PlzAccelerationSensorNode` | Speed Sensor |
+| `PlzAngleSensorNode` | Angle Sensor |
+| `PlzRotationSensorNode` | Rotation Speed Sensor |
+| `PlzBreakSensorNode` | Destroying Sensor |
+| `PlzBrokenSensorNode` | Destroyed Sensor |
+| `PlzGrabSensorNode` | Grabbed Sensor |
+| `PlzJointSliderNode` | Free Slide Connector |
+| `PlzCameraPositionNode` | Camera Position |
+| `PlzBindCommanderNode` | Destroy Object |
+| `ComparisonNode` | Comparison |
+| `TriggerNode` | Trigger From 0 |
+| `AtanNode` | Position -> Angle |
+| `TrigonometricNode` | Angle -> Position |
+| `SquareRootNode` | Square Root |
+| `PlzJointSingleAxisSliderNode` | Slide Connector |
+| `PlzGeneratorFewNode` | Launch Object (1) |
+| `PlzGeneratorManyNode` | Launch Object (100) |
+| `PlzTextureNode` | Texture |
+| `AbsoluteValueNode` | Absolute Value |
+| `NegationNode` | Inversion |
+| `TouchPositionNode` | Touch Position |
+| `PlzEasyCamera` | Game Screen |
+| `TpbPuzzleClearNode` | Puzzle Clear |
+| `TpbPuzzlePalletNode` | Unknown, but seems to be used somewhere |
+| `IntegratedSurfaceUpwardNode` | If Face Up |
+| `IntegratedAxisAngleNode` | Tilt |
+| `PlzTpsCamera` | Camera |
+| `TpbCounterNode` | Counter |
+| `TpbPlaySoundNode` | Play Sound |
+| `TpbPlayBgmNode` | Background Music |
+| `PlzIntegratedEffectNode` | Effect |
+| `IntegratedSwingedNode` | Shake |
 
 There's also a number of unused Actor types, however these are likely just holdovers from Labo Toycon Garage, which GBG is built upon. The full list is here: https://github.com/jaames/game-builder-garage-editor/blob/main/src/objects/Nodon/ActorTypes.ts
