@@ -1,4 +1,4 @@
-Game Builder Garage games are stored as individual files in the game's savedata. Game filenames follow the pattern `LgcTpbFile_MyGame[*].bin`, for user-created games, and `LgcTpbFile_Lesson[*].bin` for games created in tutorial mode. The `*` is the game's index, which begins and zero and increments for each game added -- `LgcTpbFile_MyGame[0].bin`, `LgcTpbFile_MyGame[1].bin`, etc.
+Game Builder Garage games are stored as individual files in the game's savedata. Game filenames follow the pattern `LgcTpbFile_MyGame[*].bin`, for user-created games, and `LgcTpbFile_Lesson[*].bin` for games created in tutorial mode. The `*` is the game's index, which begins at zero and increments for each game added -- `LgcTpbFile_MyGame[0].bin`, `LgcTpbFile_MyGame[1].bin`, etc.
 
 There is space allocated for 64 user-created games and 8 tutorial games.
 
